@@ -1,0 +1,6 @@
+{
+  "name": "human-bot",
+  "version": "1.0.0",
+  "license": "MIT",
+  "description": "Build a chat bot that talks like a human: browser test page, voice notes, any language, improve by score."
+}

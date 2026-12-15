@@ -1,0 +1,8 @@
+{
+  "name": "human-bot",
+  "owner": { "name": "human-bot" },
+  "description": "Build a chat bot that talks like a human.",
+  "plugins": [
+    { "name": "human-bot", "source": "./", "description": "Build a chat bot that talks like a human." }
+  ]
+}
